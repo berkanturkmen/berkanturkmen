@@ -27,6 +27,10 @@ Web uygulamalarını arayüzünden veritabanına kadar geliştiren bir yazılım
 | [**Damla**](https://github.com/berkanturkmen/Damla) | Yeni müşteriye ilk günlerinde sırayla e-postalar. | [İndir](https://github.com/berkanturkmen/Damla/releases/latest) |
 | [**Aşı**](https://github.com/berkanturkmen/Asi) | Başka firmadan gelen sitelerin taşınma takibi. | [İndir](https://github.com/berkanturkmen/Asi/releases/latest) |
 | [**Filiz**](https://github.com/berkanturkmen/Filiz) | İptal etmek isteyen müşteriye teklif. | [İndir](https://github.com/berkanturkmen/Filiz/releases/latest) |
+| [**Salkım**](https://github.com/berkanturkmen/Salkim) | Alan adı başka firmada olan veya yıllığa geçebilecek müşteriler. | [İndir](https://github.com/berkanturkmen/Salkim/releases/latest) |
+| [**Fide**](https://github.com/berkanturkmen/Fide) | Üye olup almayan ve siparişi yarım kalan müşteriler. | [İndir](https://github.com/berkanturkmen/Fide/releases/latest) |
+| [**Elek**](https://github.com/berkanturkmen/Elek) | Sunucu adreslerinin spam kara listesi denetimi. | [İndir](https://github.com/berkanturkmen/Elek/releases/latest) |
+| [**Salça**](https://github.com/berkanturkmen/Salca) | Müşteri sitelerinin yedek denetimi. | [İndir](https://github.com/berkanturkmen/Salca/releases/latest) |
 
 ## İletişim
 
