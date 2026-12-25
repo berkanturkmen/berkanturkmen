@@ -4,7 +4,7 @@
 
 Web uygulamalarını arayüzünden veritabanına kadar geliştiren bir yazılım geliştiriciyim.
 
-| | |
+| Alan | Kullandıklarım |
 | --- | --- |
 | **Arka Plan** | PHP, Laravel, Node.js |
 | **Arayüz** | JavaScript, Vue.js, Inertia.js, Tailwind CSS |
@@ -15,7 +15,7 @@ Web uygulamalarını arayüzünden veritabanına kadar geliştiren bir yazılım
 
 [Domatesli](https://domatesli.com), WISECP kullanan hosting firmaları için geliştirdiğim ücretsiz araçlardır.
 
-| Proje | Ne Yapar? | |
+| Proje | Ne Yapar? | Dosya |
 | --- | --- | --- |
 | [**Dilim**](https://github.com/berkanturkmen/Dilim) | WISECP’nin özeti, tarayıcınızın köşesinde. Chrome eklentisi. | [İndir](https://github.com/berkanturkmen/Dilim/releases/latest) |
 | [**Dalında**](https://github.com/berkanturkmen/Dalinda) | Yaklaşan yenilemeler ve gecikmiş faturalar tek listede. | [İndir](https://github.com/berkanturkmen/Dalinda/releases/latest) |
