@@ -21,6 +21,7 @@ Web uygulamalarını arayüzünden veritabanına kadar geliştiren bir yazılım
 | [**Ray**](https://github.com/berkanturkmen/Ray) | WISECP teması. Renkli bantlar, üç boyutlu sunucular. | [İndir](https://github.com/berkanturkmen/Ray/releases/latest) |
 | [**Pano**](https://github.com/berkanturkmen/Pano) | WISECP teması. Sunuculardan bir şehir, üstünde ışıklı tabela. | [İndir](https://github.com/berkanturkmen/Pano/releases/latest) |
 | [**Dilim**](https://github.com/berkanturkmen/Dilim) | WISECP’nin özeti, tarayıcınızın köşesinde. Chrome eklentisi. | [İndir](https://github.com/berkanturkmen/Dilim/releases/latest) |
+| [**Arı**](https://github.com/berkanturkmen/Ari) | Panelinizi yapay zekâ uygulamalarına bağlar. WISECP için MCP sunucusu. | [İndir](https://github.com/berkanturkmen/Ari/releases/latest) |
 | [**Dalında**](https://github.com/berkanturkmen/Dalinda) | Yaklaşan yenilemeler ve gecikmiş faturalar tek listede. | [İndir](https://github.com/berkanturkmen/Dalinda/releases/latest) |
 | [**Sera**](https://github.com/berkanturkmen/Sera) | Müşterilerinizin görebildiği durum sayfası. | [İndir](https://github.com/berkanturkmen/Sera/releases/latest) |
 | [**Korkuluk**](https://github.com/berkanturkmen/Korkuluk) | Müşteri sitelerinin ve SSL’lerin günlük denetimi. | [İndir](https://github.com/berkanturkmen/Korkuluk/releases/latest) |
