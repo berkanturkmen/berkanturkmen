@@ -13,10 +13,13 @@ Web uygulamalarını arayüzünden veritabanına kadar geliştiren bir yazılım
 
 ## Projelerim
 
-[Domatesli](https://domatesli.com), WISECP kullanan hosting firmaları için geliştirdiğim ücretsiz araçlardır.
+[Domatesli](https://domatesli.com), WISECP kullanan hosting firmaları için geliştirdiğim ücretsiz tema, modül ve araçlardır.
 
 | Proje | Ne Yapar? | Dosya |
 | --- | --- | --- |
+| [**Fiber**](https://github.com/berkanturkmen/Fiber) | WISECP teması. Yazılan alan adı ışık olup sunucuya akar. | [İndir](https://github.com/berkanturkmen/Fiber/releases/latest) |
+| [**Ray**](https://github.com/berkanturkmen/Ray) | WISECP teması. Renkli bantlar, üç boyutlu sunucular. | [İndir](https://github.com/berkanturkmen/Ray/releases/latest) |
+| [**Pano**](https://github.com/berkanturkmen/Pano) | WISECP teması. Sunuculardan bir şehir, üstünde ışıklı tabela. | [İndir](https://github.com/berkanturkmen/Pano/releases/latest) |
 | [**Dilim**](https://github.com/berkanturkmen/Dilim) | WISECP’nin özeti, tarayıcınızın köşesinde. Chrome eklentisi. | [İndir](https://github.com/berkanturkmen/Dilim/releases/latest) |
 | [**Dalında**](https://github.com/berkanturkmen/Dalinda) | Yaklaşan yenilemeler ve gecikmiş faturalar tek listede. | [İndir](https://github.com/berkanturkmen/Dalinda/releases/latest) |
 | [**Sera**](https://github.com/berkanturkmen/Sera) | Müşterilerinizin görebildiği durum sayfası. | [İndir](https://github.com/berkanturkmen/Sera/releases/latest) |
